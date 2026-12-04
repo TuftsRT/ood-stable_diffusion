@@ -1,7 +1,6 @@
 ---
 name: "AI Image Generator (Stable Diffusion)"
-category: "Interactive Apps"
-subcategory: "AI"
+category: "AI Apps"
 role: "batch_connect"
 description: |
   Stable Diffusion is a generative AI tool that creates realistic or stylized images from text descriptions, enabling exploration of visual synthesis for art, design, and data visualization. This tool is not meant for personal use.
